@@ -1,0 +1,107 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body { min-height: 100vh; }
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #5f2c82;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.login-container {
+    display: flex;
+    flex-direction: column;
+    min-height: auto;
+    width: 20.6em;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 1px 1px 20px rgba(0, 0, 0, 0.205);
+}
+
+.imagem {
+    min-height: 16.2em;
+    background: black url('../img/metal.jpg') center/cover;
+    border-radius: 20px 20px 0 0;
+    box-shadow: inset 1px 1px 20px #234e4d65;
+    overflow: hidden;
+}
+
+.login-container h1 { text-align: center; }
+.login-container p {
+    font-size: 0.9em;
+    margin: 10px 0;
+}
+
+.form {
+    margin: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3em;
+}
+
+.campo label {
+    display: flex;
+    align-items: center;
+    background-color: #49a09d;
+    border-radius: 7px;
+    padding: 5px;
+    width: 100%;
+}
+
+#iemail, #isenha {
+    padding: 10px;
+    width: 100%;
+    border-radius: 7px;
+    border: none;
+}
+
+#icon-login {
+    color: white;
+    margin: 0 5px 0 0;
+    font-size: 1.6em;
+}
+
+.btn {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3em;
+    margin-top: 0.5em;
+}
+
+button {
+    padding: 18px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    border: none;
+    background-color: #49a09d;
+    color: white;
+}
+
+button[type="button"] {
+    border: 1px solid #49a09d;
+    background-color: white;
+    color: #356e6c;
+}
+
+button[type="submit"]:hover {
+    background-color: #265352;
+}
+
+button[type="button"]:hover {
+    background-color: #49a09d46;
+    color: #265352;
+}

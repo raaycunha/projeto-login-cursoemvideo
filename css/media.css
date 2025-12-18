@@ -1,0 +1,26 @@
+@charset "UTF-8";
+
+@media screen and (min-width: 37.5em) {
+    .login-container {
+        flex-direction: row;
+        width: 100%;
+        max-width: 900px;
+    }
+    .login-container p { font-size: 1em; }
+    .imagem {
+        width: 40%;
+        border-radius: 20px 0 0 20px;
+    }
+    .form { width: 60%; }
+}
+@media screen and (min-width: 80em) {
+    .login-container {
+        flex-direction: row-reverse;
+        max-width: 70em;
+    }
+    .login-container h1 { font-size: 2.2em; }
+    .login-container p { font-size: 1.2em; }
+    .imagem {
+        border-radius: 0 20px 20px 0;
+    }
+}
